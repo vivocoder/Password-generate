@@ -21,6 +21,7 @@ body {
   max-width: 540px;
   background-color: rgba(11, 118, 195, 0.593);
   padding: 50px 30px;
+  border-radius:10px;
 
 }
 
