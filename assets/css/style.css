@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 0 10px;
+
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+  background-color: rgba(11, 118, 195, 0.593);
+  padding: 50px 30px;
+
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 1.5rem;
+
+}
+
+.inputbox {
+  width: 100%;
+  margin-bottom: 20px;
+  background-color: #fff;
+  color: #000;
+  margin-top: 20px;
+  position: relative;
+
+}
+
+.inputbox input {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+
+}
+
+.inputbox i {
+  position: absolute;
+  font-size: 1.2rem;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+cursor: pointer;
+}
+button{
+  background-color: #000;
+  border: 0;
+  outline: 0;
+  color: #fff;
+  padding: 10px 15px;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.inputbox i:hover{
+  color: rgb(10, 10, 218);
+}
